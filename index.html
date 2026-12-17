@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071629">
+  <meta name="description" content="МАСТЕРS35 — ремонт электроинструмента, садовой и бытовой техники, обслуживание двигателей генераторов в Вологде. Работаем с частными и корпоративными клиентами.">
+  <title>МАСТЕРS35 — ремонт инструментов и бытовой техники в Вологде</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#061426;--panel:#0d2038;--panel2:#102945;--yellow:#ffd21c;--yellow2:#ffb800;--white:#f7f9fc;--muted:#a9b8ca;--line:rgba(255,255,255,.1);--blue:#1476d4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button,input,textarea{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topline{background:#030d1a;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.topline .wrap{display:flex;justify-content:space-between;gap:15px;padding:9px 0;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(6,20,38,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:15px 0}.brand{font-weight:900;font-size:25px;letter-spacing:-1.3px}.brand b{color:var(--yellow)}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.8px;text-transform:uppercase;line-height:1.3}.links{display:flex;gap:22px;align-items:center;font-size:13px;color:#d4deea}.links a:hover{color:var(--yellow)}.phone{font-weight:900;color:var(--yellow);white-space:nowrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:10px;background:var(--yellow);color:#101820;font-weight:900;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#ffe36a;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.25)}.btn.outline:hover{border-color:var(--yellow);color:var(--yellow)}
+    .hero{padding:42px 0 58px;background:radial-gradient(circle at 75% 25%,rgba(20,118,212,.23),transparent 35%),linear-gradient(180deg,#091c33,#061426)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--yellow);font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--yellow);border-radius:50%;box-shadow:0 0 14px var(--yellow)}h1{font-size:clamp(38px,5.3vw,68px);line-height:1.02;letter-spacing:-2.5px;margin:17px 0 20px;font-weight:900}h1 span{color:var(--yellow)}.lead{font-size:17px;color:#c1ccda;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0}.hero-note{color:var(--muted);font-size:13px}.hero-image{border:1px solid rgba(255,210,28,.35);border-radius:18px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4)}.hero-image img{width:100%;height:auto}.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:#dbe5f0;font-size:12px}
+    section{padding:76px 0}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:var(--yellow);font-weight:900;text-transform:uppercase;letter-spacing:1.7px;font-size:11px}.section-head h2{font-size:clamp(29px,4vw,44px);line-height:1.1;margin:10px 0 12px;letter-spacing:-1.4px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px;min-height:220px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(255,210,28,.55)}.card .ico{font-size:31px}.card h3{margin:12px 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px}.card ul{padding-left:17px;color:#d4deea;font-size:12px}.price{display:inline-block;margin-top:14px;color:var(--yellow);font-weight:900;font-size:14px}
+    .darkband{background:#0a1b30;border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.service{padding:20px;background:#0d2038;border:1px solid var(--line);border-radius:14px}.service h3{margin:0 0 8px;color:var(--yellow);font-size:17px}.service p{margin:0;color:#c0ccda;font-size:13px}.service .tag{font-size:11px;color:var(--muted);margin-top:10px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:3px solid var(--yellow);background:var(--panel);padding:20px;border-radius:0 0 13px 13px}.num{font-size:26px;font-weight:900;color:var(--yellow)}.step h3{font-size:15px;margin:6px 0}.step p{font-size:12px;color:var(--muted);margin:0}
+    .b2b{background:linear-gradient(120deg,#102b49,#0a1a2e);border:1px solid rgba(255,210,28,.35);border-radius:20px;padding:36px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}.b2b h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:10px 0}.b2b p{color:#c1ccda}.b2b ul{color:#dce5ef;padding-left:20px}.b2b .sidebox{background:rgba(2,12,24,.4);border:1px solid var(--line);border-radius:14px;padding:22px}.sidebox strong{display:block;color:var(--yellow);font-size:18px;margin-bottom:8px}
+    .gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:15px;border:1px solid var(--line)}.video-box{background:var(--panel);padding:14px;border:1px solid var(--line);border-radius:15px}.video-box video{width:100%;border-radius:10px;display:block}.video-box p{font-size:12px;color:var(--muted)}
+    .reviews{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.rating{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:16px}.rating h3{margin:0 0 8px}.rating p{color:var(--muted);font-size:13px}.mapframe{width:100%;height:270px;border:0;border-radius:15px;background:#10243b}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.contact-row{padding:12px 0;border-bottom:1px solid var(--line)}.contact-row:last-child{border:0}.contact-row small{display:block;color:var(--muted);font-size:11px}.contact-row strong{font-size:16px}.form{display:grid;gap:12px}.form input,.form textarea{width:100%;padding:13px 14px;background:#061426;border:1px solid var(--line);border-radius:9px;color:white;outline:none}.form input:focus,.form textarea:focus{border-color:var(--yellow)}.form small{color:var(--muted);font-size:11px}.form-status{font-size:12px;color:var(--yellow);min-height:18px}
+    footer{background:#030d1a;border-top:1px solid var(--line);padding:35px 0 22px}.footgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.agency{border-left:2px solid var(--yellow);padding-left:16px;color:#9eafc2;font-size:12px}.agency strong{color:#e8edf4;font-size:14px}.agency a{color:var(--yellow);text-decoration:underline}.copy{border-top:1px solid var(--line);margin-top:25px;padding-top:16px;color:#71849a;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.mobilebar{display:none}
+    @media(max-width:900px){.links{display:none}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.b2b{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.reviews,.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.topline .wrap{font-size:11px}.nav{padding:12px 0}.phone{font-size:13px}.brand{font-size:22px}.hero{padding:30px 0 42px}h1{font-size:43px}.lead{font-size:15px}.hero-actions .btn{width:100%}section{padding:54px 0}.cards,.service-grid,.steps{grid-template-columns:1fr}.card{min-height:0}.b2b{padding:23px}.footgrid{grid-template-columns:1fr}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#030d1a;border-top:1px solid var(--line);padding:9px 14px;gap:9px}.mobilebar .btn{flex:1;padding:11px;font-size:13px}.copy{padding-bottom:65px}}
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap"><span>Вологда · Чернышевского, 120Г</span><span>Работаем с частными клиентами и организациями</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home">МАСТЕР<b>S35</b><small>Ремонт инструментов и бытовой техники</small></a>
+    <nav class="links"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#business">Организациям</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+    <a class="phone" href="tel:+79950348992">+7 (995) 034-89-92</a>
+  </div></header>
+
+  <main id="home">
+    <div class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Ремонт в Вологде</div>
+        <h1>Вернём вашу<br><span>технику к работе</span></h1>
+        <p class="lead">Диагностика, ремонт и обслуживание электроинструмента, садовой техники, бытовых приборов и двигателей генераторов.</p>
+        <div class="hero-actions"><a class="btn" href="tel:+79950348992">Позвонить: +7 (995) 034-89-92</a><a class="btn outline" href="#request">Оставить заявку</a></div>
+        <div class="hero-note">Стоимость работ — от 500 ₽. Итоговая цена определяется после диагностики.</div>
+        <div class="chips"><span class="chip">Частным клиентам</span><span class="chip">Организациям</span><span class="chip">Работа по договору</span></div>
+      </div>
+      <div class="hero-image"><img src="assets/masters35-banner.png" alt="МАСТЕРS35 — ремонт инструментов и бытовой техники"></div>
+    </div></div>
+
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">Наши направления</div><h2>Что мы ремонтируем</h2><p>Принимаем технику на диагностику и ремонт по основным направлениям. Если сомневаетесь, подходит ли ваша неисправность, позвоните и уточните.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🛠️</div><h3>Электроинструмент</h3><p>Ремонт и обслуживание инструмента для дома, мастерской и профессиональных задач.</p><ul><li>Дрели и шуруповёрты</li><li>Перфораторы и болгарки</li><li>Электропилы и другой инструмент</li></ul><span class="price">Работы от 500 ₽</span></article>
+        <article class="card"><div class="ico">🌿</div><h3>Садовая техника</h3><p>Диагностика и ремонт оборудования для ухода за участком и территорией.</p><ul><li>Бензопилы и триммеры</li><li>Газонокосилки</li><li>Мотоблоки и культиваторы</li><li>Снегоуборочная техника</li></ul><span class="price">Работы от 500 ₽</span></article>
+        <article class="card"><div class="ico">🏠</div><h3>Бытовая техника</h3><p>Ремонт распространённых бытовых приборов.</p><ul><li>Стиральные машины</li><li>Холодильники</li><li>Микроволновые печи</li><li>Кулеры и пылесосы</li></ul><span class="price">Работы от 500 ₽</span></article>
+        <article class="card"><div class="ico">⚙️</div><h3>Генераторы</h3><p>Работы с бензиновыми и дизельными генераторами в части двигателя.</p><ul><li>Диагностика двигателя</li><li>Техническое обслуживание</li><li>Ремонт двигателя</li></ul><span class="price">Работы от 500 ₽</span></article>
+      </div>
+    </div></section>
+
+    <section class="darkband"><div class="wrap">
+      <div class="section-head"><div class="kicker">Услуги подробнее</div><h2>Помогаем разобраться с неисправностью</h2><p>Окончательный перечень работ и возможность ремонта конкретной модели уточняйте у мастера до доставки техники.</p></div>
+      <div class="service-grid">
+        <div class="service"><h3>Диагностика неисправности</h3><p>Первичная проверка, поиск причины неисправности и согласование дальнейших работ.</p><div class="tag">Стоимость от 500 ₽ — уточняется при обращении</div></div>
+        <div class="service"><h3>Ремонт и замена узлов</h3><p>Ремонт механических и электрических узлов инструмента в пределах специализации мастерской.</p><div class="tag">После диагностики и согласования</div></div>
+        <div class="service"><h3>Техническое обслуживание</h3><p>Профилактические работы и обслуживание техники, двигателей и оборудования.</p><div class="tag">По согласованному перечню работ</div></div>
+        <div class="service"><h3>Ремонт двигателей генераторов</h3><p>Диагностика, ТО и ремонт бензиновых и дизельных двигателей генераторов.</p><div class="tag">Электрическую часть генератора не ремонтируем</div></div>
+      </div>
+      <p style="color:#a9b8ca;font-size:12px;margin-top:18px">Не принимаем в ремонт телевизоры и сложную электронику с неисправностями микросхем. Если генератор не вырабатывает ток при исправном двигателе, такая неисправность не относится к нашему профилю.</p>
+    </div></section>
+
+    <section id="process"><div class="wrap">
+      <div class="section-head"><div class="kicker">Понятный порядок работы</div><h2>Как проходит ремонт</h2><p>Сначала выясняем причину неисправности и согласуем стоимость — только после этого приступаем к ремонту.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><h3>Обращение</h3><p>Позвоните или напишите, расскажите о технике и неисправности.</p></div>
+        <div class="step"><div class="num">02</div><h3>Диагностика</h3><p>Мастер проверяет оборудование и определяет возможные причины поломки.</p></div>
+        <div class="step"><div class="num">03</div><h3>Согласование</h3><p>Обсуждаем объём работ и стоимость. Без согласования дополнительные работы не начинаются.</p></div>
+        <div class="step"><div class="num">04</div><h3>Ремонт</h3><p>Выполняем согласованные работы и сообщаем о готовности техники.</p></div>
+      </div>
+    </div></section>
+
+    <section id="business" class="darkband"><div class="wrap">
+      <div class="b2b">
+        <div><div class="kicker">Для юридических лиц и организаций</div><h2>Ремонт оборудования для вашего бизнеса</h2><p>МАСТЕРS35 рассматривает сотрудничество с организациями, которым необходим ремонт и обслуживание инструмента, садовой техники и оборудования с бензиновыми или дизельными двигателями.</p>
+          <ul><li>Разовые заявки на ремонт оборудования</li><li>Регулярное обслуживание техники</li><li>Ремонт инструмента и техники для рабочих бригад</li><li>Обсуждение условий и сотрудничество по договору</li></ul>
+          <a class="btn" href="tel:+79950348992">Обсудить сотрудничество</a>
+        </div>
+        <div class="sidebox"><strong>Нужен надёжный подрядчик по ремонту?</strong><p>Свяжитесь с нами, расскажите о парке оборудования и задачах вашей организации. Обсудим подходящий формат работы, перечень услуг и условия сотрудничества.</p><a href="https://vk.ru/macteps35" target="_blank" rel="noopener" class="btn outline">Написать ВКонтакте</a></div>
+      </div>
+    </div></section>
+
+    <section id="gallery"><div class="wrap">
+      <div class="section-head"><div class="kicker">Мастерская и техника</div><h2>Работаем с разными видами оборудования</h2><p>Ниже — видеоматериал из сообщества МАСТЕРS35. Фотографии конкретных выполненных работ и мастерской можно добавить в галерею после получения оригиналов от заказчика.</p></div>
+      <div class="gallery">
+        <img src="assets/masters35-banner.png" alt="Направления ремонта МАСТЕРS35">
+        <div class="video-box"><video controls playsinline preload="metadata" poster="assets/masters35-banner.png"><source src="assets/masters35-vk-video.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><p>Видеоматериал предоставлен сообществом МАСТЕРS35.</p></div>
+      </div>
+    </div></section>
+
+    <section id="reviews" class="darkband"><div class="wrap">
+      <div class="section-head"><div class="kicker">Репутация и обратная связь</div><h2>Отзывы о мастерской</h2><p>Посмотрите актуальные оценки и отзывы клиентов на Яндекс Картах.</p></div>
+      <div class="reviews">
+        <div class="rating"><h3>МАСТЕРS35 на Яндекс Картах</h3><p>Откройте карточку организации, чтобы посмотреть отзывы, фотографии, маршрут и актуальную информацию.</p>
+          <iframe title="Рейтинг МАСТЕРS35 на Яндекс Картах" src="https://yandex.ru/sprav/widget/rating-badge/43063490927?type=rating&amp;theme=dark" width="150" height="50" frameborder="0" loading="lazy"></iframe>
+          <p><a class="btn outline" href="https://yandex.ru/maps/?text=МАСТЕРS35%20Вологда%20Чернышевского%20120Г" target="_blank" rel="noopener">Открыть Яндекс Карты</a></p>
+        </div>
+        <div><iframe class="mapframe" title="Карта района мастерской МАСТЕРS35" src="https://yandex.ru/map-widget/v1/?text=Вологда%2C%20Чернышевского%2C%20120Г&amp;z=16" loading="lazy"></iframe></div>
+      </div>
+    </div></section>
+
+    <section id="contacts"><div class="wrap">
+      <div class="section-head"><div class="kicker">Связаться с нами</div><h2>Привозите технику на диагностику</h2><p>Позвоните, чтобы уточнить, принимаем ли вашу модель и неисправность в работу.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-row"><small>Телефон</small><strong><a href="tel:+79950348992">+7 (995) 034-89-92</a></strong></div>
+          <div class="contact-row"><small>Адрес</small><strong>Вологда, ул. Чернышевского, 120Г</strong></div>
+          <div class="contact-row"><small>ВКонтакте</small><strong><a href="https://vk.ru/macteps35" target="_blank" rel="noopener">vk.ru/macteps35</a></strong></div>
+          <div class="contact-row"><small>Стоимость</small><strong>Работы от 500 ₽</strong></div>
+          <p style="color:#a9b8ca;font-size:12px">Окончательная стоимость определяется после диагностики и согласования объёма работ.</p>
+        </div>
+        <div class="contact-card" id="request"><h3 style="margin-top:0">Заявка на ремонт</h3>
+          <form class="form" id="leadForm">
+            <input id="clientName" name="name" placeholder="Ваше имя" autocomplete="name" required>
+            <input id="clientPhone" name="phone" placeholder="Ваш телефон" autocomplete="tel" required>
+            <textarea id="clientMessage" name="message" rows="4" placeholder="Что нужно отремонтировать?"></textarea>
+            <button class="btn" type="submit">Подготовить обращение</button>
+            <small>Демо-форма: она откроет ваше почтовое приложение с подготовленным письмом. Для полноценной отправки заявок требуется подключить почту или CRM владельца сайта.</small>
+            <div class="form-status" id="formStatus" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <div class="footgrid">
+      <div><a class="brand" href="#home">МАСТЕР<b>S35</b><small>Ремонт инструментов и бытовой техники</small></a><p style="font-size:12px;color:#9eafc2;max-width:430px">Ремонт электроинструмента, садовой и бытовой техники, диагностика и обслуживание двигателей генераторов в Вологде.</p></div>
+      <div class="agency"><strong>Разработка и цифровое развитие — Banana Agency</strong><p>Сайт разработан и создан командой Banana Agency. Мы помогаем компании развивать цифровое присутствие, привлекать новых клиентов и выстраивать эффективные каналы взаимодействия с частными и корпоративными заказчиками.</p><a href="https://vk.ru/antidolgi24ru" target="_blank" rel="noopener">Banana Agency — ВКонтакте</a></div>
+    </div>
+    <div class="copy"><span>© <span id="year"></span> МАСТЕРS35. Информация на сайте носит ознакомительный характер.</span><span>Дизайн и разработка — Banana Agency</span></div>
+  </div></footer>
+  <div class="mobilebar"><a class="btn" href="tel:+79950348992">Позвонить</a><a class="btn outline" href="#request">Заявка</a></div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('leadForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name=document.getElementById('clientName').value.trim();
+      const phone=document.getElementById('clientPhone').value.trim();
+      const message=document.getElementById('clientMessage').value.trim();
+      const subject=encodeURIComponent('Заявка с сайта МАСТЕРS35');
+      const body=encodeURIComponent('Имя: '+name+'\nТелефон: '+phone+'\nЧто требуется: '+message);
+      document.getElementById('formStatus').textContent='Открываем почтовое приложение для отправки обращения…';
+      window.location.href='mailto:?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
